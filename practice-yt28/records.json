@@ -1,0 +1,189 @@
+{
+ "version": "PA01-YT28-TRACE-r02",
+ "notice": "Invented teaching records. No robot, network or operating data.",
+ "time": "milliseconds on one simulated clock",
+ "runs": [
+  {
+   "run_id": "J17-A",
+   "job": 17,
+   "events": [
+    {
+     "id": "R17",
+     "type": "request",
+     "source": "operator",
+     "t": 10,
+     "text": "go to far corner"
+    },
+    {
+     "id": "P17",
+     "type": "progress",
+     "source": "controller",
+     "t": 25,
+     "text": "working"
+    },
+    {
+     "id": "C17",
+     "type": "reply",
+     "source": "controller",
+     "t": 40,
+     "text": "done"
+    },
+    {
+     "id": "O17",
+     "type": "observation",
+     "source": "position sensor",
+     "captured": 55,
+     "t": 60,
+     "text": "cart on start square"
+    }
+   ]
+  },
+  {
+   "run_id": "J17-B",
+   "job": 17,
+   "events": [
+    {
+     "id": "R17",
+     "type": "request",
+     "source": "operator",
+     "t": 10,
+     "text": "go to far corner"
+    },
+    {
+     "id": "P17",
+     "type": "progress",
+     "source": "controller",
+     "t": 25,
+     "text": "working"
+    },
+    {
+     "id": "C17",
+     "type": "reply",
+     "source": "controller",
+     "t": 40,
+     "text": "done"
+    }
+   ]
+  },
+  {
+   "run_id": "J17-C",
+   "job": 17,
+   "events": [
+    {
+     "id": "R17",
+     "type": "request",
+     "source": "operator",
+     "t": 10,
+     "text": "go to far corner"
+    },
+    {
+     "id": "P17",
+     "type": "progress",
+     "source": "controller",
+     "t": 25,
+     "text": "working"
+    },
+    {
+     "id": "C17",
+     "type": "reply",
+     "source": "controller",
+     "t": 40,
+     "text": "done"
+    },
+    {
+     "id": "O17",
+     "type": "observation",
+     "source": "position sensor",
+     "captured": 55,
+     "t": 60,
+     "text": "cart at far corner"
+    }
+   ]
+  },
+  {
+   "run_id": "J17-D",
+   "job": 17,
+   "events": [
+    {
+     "id": "R17",
+     "type": "request",
+     "source": "operator",
+     "t": 10,
+     "text": "go to far corner"
+    },
+    {
+     "id": "P17",
+     "type": "progress",
+     "source": "controller",
+     "t": 25,
+     "text": "working"
+    },
+    {
+     "id": "C17",
+     "type": "reply",
+     "source": "controller",
+     "t": 40,
+     "text": "done"
+    },
+    {
+     "id": "O18",
+     "type": "observation",
+     "source": "position sensor",
+     "captured": 55,
+     "t": 60,
+     "text": "cart at far corner",
+     "job": 18
+    }
+   ]
+  },
+  {
+   "run_id": "J31-A",
+   "job": 31,
+   "events": [
+    {
+     "id": "C31",
+     "type": "reply",
+     "source": "controller",
+     "t": 210,
+     "text": "done"
+    },
+    {
+     "id": "O31",
+     "type": "observation",
+     "source": "gripper sensor",
+     "captured": 190,
+     "t": 240,
+     "text": "gripper closed"
+    }
+   ]
+  },
+  {
+   "run_id": "J32-A",
+   "job": 32,
+   "events": [
+    {
+     "id": "R32",
+     "type": "request",
+     "source": "operator",
+     "t": 280,
+     "text": "close the door"
+    },
+    {
+     "id": "C32",
+     "type": "reply",
+     "source": "controller",
+     "t": 300,
+     "text": "done"
+    },
+    {
+     "id": "O32",
+     "type": "observation",
+     "source": "door sensor",
+     "captured": 320,
+     "t": 345,
+     "text": "door open"
+    }
+   ]
+  }
+ ]
+}
