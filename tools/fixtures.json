@@ -1,0 +1,27 @@
+{
+  "version": "PC-PA01-PILOT-r01",
+  "notice": "Original synthetic educational fixtures; no hardware, real map, operating data or performance evidence.",
+  "frames": [
+    {"id":"worked","ox":1,"oy":2,"theta":0,"px":2,"py":1},
+    {"id":"challenge","ox":4,"oy":3,"theta":90,"px":2,"py":1},
+    {"id":"reverse","ox":-2,"oy":1,"theta":-90,"px":-1,"py":3},
+    {"id":"halfturn","ox":3,"oy":-2,"theta":180,"px":-2,"py":1},
+    {"id":"oblique","ox":0,"oy":0,"theta":45,"px":1,"py":1}
+  ],
+  "reach": [
+    {"id":"inner","a":2,"b":1,"x":0,"y":0},
+    {"id":"inner_edge","a":2,"b":1,"x":1,"y":0},
+    {"id":"reachable","a":2,"b":1,"x":2,"y":1},
+    {"id":"outer_edge","a":2,"b":1,"x":3,"y":0},
+    {"id":"unreachable","a":2,"b":1,"x":4,"y":0}
+  ],
+  "maps": [
+    {"id":"worked","grid":["S...G",".....",".....",".....","....."]},
+    {"id":"detour","grid":["S###G",".....",".....",".....","....."]},
+    {"id":"backtrack","grid":["S###G",".#.#.",".....",".#.#.","....."]},
+    {"id":"barrier","grid":["S.#.G","..#..","..#..","..#..","..#.."]},
+    {"id":"unknown_wall","grid":["S.?.G","..?..","..?..","..?..","..?.."]},
+    {"id":"invalid_start","grid":["....G",".....",".....",".....","....."]},
+    {"id":"same_cell","grid":["B....",".....",".....",".....","....."]}
+  ]
+}

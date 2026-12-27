@@ -1,0 +1,4 @@
+Python 3.12.16
+v24.24.0
+PASS: 1366 assertions; 110 frame inputs, 9 reach inputs, 212 map inputs; independent shortest-distance oracle, JS/Python parity, deterministic file rebuild, JS syntax.
+LIMIT: interactive DOM/browser/visual checks not run; no physical robot, no learner validation.

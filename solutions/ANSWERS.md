@@ -1,0 +1,9 @@
+# Reference answers — open after attempt
+Computed fixture records are in reference_results.json. Every number is an output of the mathematical or graph reference model, not a measured physical result.
+
+## L02
+Worked (3,3). Challenge: local rotation (+90°) turns (2,1) into (−1,2); adding (4,3) produces (3,5). Reverse: (−1,3) rotated −90° becomes (3,1); origin (−2,1) gives (1,2). Halfturn: (−2,1) rotates to (2,−1); plus (3,−2) = (5,−3). The inverse subtracts the world origin then rotates by the negative angle. Round-off can be present; compare using stated tolerance, not textual equality of float representations.
+For lengths 2 and 1 the ideal interval is [1,3]. Target radii 0, 1, sqrt(5), 3, 4; statuses unreachable, reachable, reachable, reachable, unreachable respectively. The boundary is included. The annulus definition ignores all collision, occlusion, constraints, torque, speed and other physical issues; no qualified real reach assertion. Blank/range-invalid input must be reported as invalid, not silently substituted.
+## L05
+Worked four edges; detour six edges via row 1; backtrack eight edges via row 2. Barrier and unknown wall NO_PATH, not zero distance. Unknown is an epistemic map state, excluded by this toy rule; it is not known occupied. Invalid-start fixture INVALID_ENDPOINTS, because S is absent. Same-cell fixture PATH_FOUND with 0 edges and one cell. Multiple shortest routes may be valid; deterministic ordering chooses one. A valid route in a static unit-cost graph is not a trajectory, controller command, collision guarantee or measured completion.
+See generated JSON for exact paths and queue-expansion order. If your edited map differs, compare status and length under its explicit assumptions. Start/goal, map and observation accuracy, moving bodies, dynamics and physical safety remain outside this virtual calculation.
