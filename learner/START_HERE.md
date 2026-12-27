@@ -1,9 +1,9 @@
 # Virtual Cart Sandbox — pilot exercises L02 and L05
 
-Private review copy. Data and all examples are original and synthetic. No hardware, Internet, login, paid API, robot operation or coding required. Browser UI is a prototype: the computational models passed automated tests; browser interaction and mobile/visual checks remain untested. A validated browser edition must be accepted before public distribution.
+Data and all examples are original and synthetic. No hardware, login, paid API, robot operation or coding required. These are prototype exercises that have not been tested with learners.
 
 ## How to learn from the package
-When the verified public release exists, download its ZIP from the personal course's GitHub Releases page and extract it. Open `learner/start_here.html` from the extracted folder using a supported browser. The page embeds the same fixture data and computation model shipped in `tools/fixtures.json`; it needs no external libraries, server or network. This private handoff is not a published student release. Do not enter real robot or organizational data.
+Open the lab in your browser at https://mukeshkumarsingh-learning.github.io/physical-ai-systems-youtube/learner/start_here.html, or download the repository ZIP, extract it and open `learner/start_here.html`. The page embeds the same data and model as `tools/fixtures.json`. Do not enter real robot or organizational data.
 
 Optional local/VM alternative (Python 3 standard library, version to be confirmed): from the extracted package root, run `python tools/models.py` (Windows may use `py`, Linux/VM may use `python3`). It prints reference fixture computations to stdout, including the solutions: attempt the questions first. No code editing, installs, or admin privileges required if Python is already available. A plain-text route below lets you complete each exercise without running any tool. Remove the extracted folder when finished; keep your own exported results if desired. No server processes are started.
 
